@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+	--font-family-sans: 'Nunito', system-ui, sans-serif;
+}
+
+@layer base {
+	/* Smooth scrolling & Font */
+	html {
+		scroll-behavior: smooth;
+	}
+
+	body,
+	* {
+		font-family: 'Nunito', system-ui, sans-serif !important;
+	}
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+	width: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+	background: linear-gradient(to bottom, #f59e0b, #ea580c);
+	border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(to bottom, #d97706, #c2410c);
+}
